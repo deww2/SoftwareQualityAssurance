@@ -1,0 +1,643 @@
+{
+  "id": "98fb9097-4a13-4ddd-872e-a23b64b04fa7",
+  "version": "2.0",
+  "name": "etsy-profile-tests.side",
+  "url": "https://www.etsy.com",
+  "tests": [{
+    "id": "b4c1d3ec-aba2-4b8e-af37-f63b4876beb6",
+    "name": "TC_001_Update_Profile_Pic_Positive",
+    "commands": [{
+      "id": "02a56b96-295c-419d-b8f3-2f27d71ef2af",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "64a62ff4-2abc-4e73-adb7-b4c986cb1a1e",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f874ff4e-cfce-4321-8728-e2b50d1a0f7b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.inline-overlay-trigger",
+      "targets": [
+        ["css=.inline-overlay-trigger", "css:finder"],
+        ["xpath=//header[@id='gnav-header-inner']/div[4]/nav/ul/li/button", "xpath:idRelative"],
+        ["xpath=//li/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Sign in')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "8ea6394b-878d-49a3-88ad-19469adca6b9",
+      "comment": "",
+      "command": "type",
+      "target": "id=join_neu_email_field",
+      "targets": [
+        ["id=join_neu_email_field", "id"],
+        ["name=email", "name"],
+        ["css=#join_neu_email_field", "css:finder"],
+        ["xpath=//input[@id='join_neu_email_field']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "dew.mc3@gmail.com"
+    }, {
+      "id": "ebf157e0-a342-4e38-93ed-78546b659fe4",
+      "comment": "",
+      "command": "type",
+      "target": "id=join_neu_password_field",
+      "targets": [
+        ["id=join_neu_password_field", "id"],
+        ["name=password", "name"],
+        ["css=#join_neu_password_field", "css:finder"],
+        ["xpath=//input[@id='join_neu_password_field']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[3]/input", "xpath:idRelative"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "Nada123@@"
+    }, {
+      "id": "878e34a4-c0b8-4611-9c86-42b4b3091c18",
+      "comment": "",
+      "command": "click",
+      "target": "name=submit_attempt",
+      "targets": [
+        ["name=submit_attempt", "name"],
+        ["css=.wt-validation > .wt-btn", "css:finder"],
+        ["xpath=//button[@name='submit_attempt']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[7]/div/button", "xpath:idRelative"],
+        ["xpath=//form/div/div/div[7]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "52c4dcf9-4866-40b8-9f7b-b41048ba3688",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=.ge-menu--you-menu > .wt-icon > svg",
+      "targets": [],
+      "value": "10000"
+    }, {
+      "id": "e8ecfe09-0db6-4362-8be6-a220d8be9099",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ge-menu--you-menu > .wt-icon > svg",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "60fbd773-21ad-40e5-8e89-046ecfe6d418",
+      "comment": "",
+      "command": "click",
+      "target": "css=.wt-m-xs-0:nth-child(2)",
+      "targets": [
+        ["css=.wt-m-xs-0:nth-child(2)", "css:finder"],
+        ["xpath=//header[@id='gnav-header-inner']/div[4]/nav/ul/li[5]/div/div/ul/li/a/span/p", "xpath:idRelative"],
+        ["xpath=//span/p", "xpath:position"],
+        ["xpath=//p[contains(.,'View your profile')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "2181a7ce-b94d-4826-b836-cab7fbd27f4f",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Edit public profile",
+      "targets": [
+        ["linkText=Edit public profile", "linkText"],
+        ["css=.wt-display-flex-xs:nth-child(2) > .wt-mr-xs-2", "css:finder"],
+        ["xpath=//a[contains(text(),'Edit public profile')]", "xpath:link"],
+        ["xpath=//div[@id='focused_search_large_header']/div/div/div[2]/div/div/div/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/your/profile?ref=profile_header')]", "xpath:href"],
+        ["xpath=//div/div/div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Edit public profile')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0d97f14f-59c4-4a8a-a2cd-9de108fb0121",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3b757268-fa1f-40ac-8377-55949d99c4b6",
+      "comment": "",
+      "command": "click",
+      "target": "id=avatar",
+      "targets": [
+        ["id=avatar", "id"],
+        ["name=avatar", "name"],
+        ["css=#avatar", "css:finder"],
+        ["xpath=//input[@id='avatar']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/form/div/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//div/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "730eb122-ab7c-4245-926b-39d1e6d14492",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "id=avatar_img",
+      "targets": [],
+      "value": "C:\\Users\\Fanto\\OneDrive\\Desktop\\immjj.png"
+    }, {
+      "id": "31355f58-1034-407c-91f3-60d372a95511",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//input[@value='Save Changes']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/form/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ed0157d0-d21a-48c2-8b42-a87ba80ab66e",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#avatar_img",
+      "targets": [],
+      "value": "10000"
+    }, {
+      "id": "f022de94-8c98-49de-9df9-bf67537e271a",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "402324bd-df88-423f-90c7-fa3ca34f9673",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=#messages > h3",
+      "targets": [],
+      "value": "Your changes have been saved."
+    }, {
+      "id": "1ef80ed5-a860-48da-b71f-445e876d0a1a",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "id=avatar_img",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "75d65d95-a2b4-4b18-9166-57cd1f6596f9",
+    "name": "TC_002_Update_Profile_Pic_Negative",
+    "commands": [{
+      "id": "55b26eb8-7692-4470-a6f9-478299dc5b1f",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d1a6b7cb-3cf0-4678-8d88-db47561c0405",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6bd3875c-9690-4f6b-b2dc-85f9bb1d31c9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.inline-overlay-trigger",
+      "targets": [
+        ["css=.inline-overlay-trigger", "css:finder"],
+        ["xpath=//header[@id='gnav-header-inner']/div[4]/nav/ul/li/button", "xpath:idRelative"],
+        ["xpath=//li/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Sign in')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9cc43418-0f94-494b-831e-ee2f467373ae",
+      "comment": "",
+      "command": "click",
+      "target": "id=join_neu_email_field",
+      "targets": [
+        ["id=join_neu_email_field", "id"],
+        ["name=email", "name"],
+        ["css=#join_neu_email_field", "css:finder"],
+        ["xpath=//input[@id='join_neu_email_field']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9996aab8-59ca-4dfc-b3f8-6b8b29800a71",
+      "comment": "",
+      "command": "type",
+      "target": "id=join_neu_email_field",
+      "targets": [
+        ["id=join_neu_email_field", "id"],
+        ["name=email", "name"],
+        ["css=#join_neu_email_field", "css:finder"],
+        ["xpath=//input[@id='join_neu_email_field']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "dew.mc3@gmail.com"
+    }, {
+      "id": "afd75fd4-ff00-443c-85c9-9099879dfa2c",
+      "comment": "",
+      "command": "click",
+      "target": "id=join_neu_password_field",
+      "targets": [
+        ["id=join_neu_password_field", "id"],
+        ["name=password", "name"],
+        ["css=#join_neu_password_field", "css:finder"],
+        ["xpath=//input[@id='join_neu_password_field']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[3]/input", "xpath:idRelative"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b6d36a1c-d46d-4dcd-8f6c-65e4155c9677",
+      "comment": "",
+      "command": "type",
+      "target": "id=join_neu_password_field",
+      "targets": [
+        ["id=join_neu_password_field", "id"],
+        ["name=password", "name"],
+        ["css=#join_neu_password_field", "css:finder"],
+        ["xpath=//input[@id='join_neu_password_field']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[3]/input", "xpath:idRelative"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "Nada123@@"
+    }, {
+      "id": "c7a27654-9047-44c9-b66e-98eb11c992c7",
+      "comment": "",
+      "command": "click",
+      "target": "name=submit_attempt",
+      "targets": [
+        ["name=submit_attempt", "name"],
+        ["css=.wt-validation > .wt-btn", "css:finder"],
+        ["xpath=//button[@name='submit_attempt']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[7]/div/button", "xpath:idRelative"],
+        ["xpath=//form/div/div/div[7]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d98c7cb1-23a4-4e5b-998e-fa0fcf5697cb",
+      "comment": "",
+      "command": "click",
+      "target": "   css=.ge-menu--you-menu > .wt-icon > svg",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c4b1863d-aecb-4bbe-a49f-8c208b6f1f18",
+      "comment": "",
+      "command": "click",
+      "target": "css=.wt-m-xs-0:nth-child(2)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "db1c3af5-afdc-42e9-80c4-42b4b3dd9e39",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Edit public profile",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ad601615-89fb-4d4e-9742-fd4f2d69217b",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a8f86af6-a7cd-4ef0-b37d-854337796f73",
+      "comment": "",
+      "command": "click",
+      "target": "id=avatar",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ef92683b-1756-48c8-aa3c-abc02bb0d94a",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "id=avatar",
+      "targets": [],
+      "value": "C:\\Users\\Fanto\\Downloads\\Lab 3 - Selenium IDE.pdf"
+    }, {
+      "id": "3e2da15a-42ed-4b6f-a50f-4cc290f21f9a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//input[@value='Save Changes']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/form/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cfe6347d-4450-4357-9ab1-79c5165d1c22",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2b55b4e7-7861-4645-aa8f-e97603b9c4fc",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "id=avatar_img",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d0f871d4-bed9-4e1f-bfa5-6cbdff50cd5c",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "b579a00f-a719-4e9b-902d-cd0da2351924",
+    "name": "TC_003_Edit_Profile_Info_Negative",
+    "commands": [{
+      "id": "d9db7512-45dc-45cb-aa7b-9bd23eb54935",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f7bbfaf0-8f66-47cb-a270-c8a802f14bf7",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2c596731-4b13-41f3-abaf-4c2e6f2984c8",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.shoppable-hero-page__item > .wt-card__action-link",
+      "targets": [
+        ["css=.shoppable-hero-page__item > .wt-card__action-link", "css:finder"],
+        ["xpath=//main[@id='content']/div/div/div/div/section/div[2]/div/div/div/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://www.etsy.com/search?q=garden+gift&anchor_listing_id=1817038503&mosv=sese&moci=1356634454515&mosi=1356674146053&max=25&is_merch_library=true&ref=hp_shoppable_hero_secondary')]", "xpath:href"],
+        ["xpath=//div[2]/div/div/div/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "212f158c-375d-4f3f-bd92-c24b813cd318",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.shoppable-hero-page__item > .wt-card__action-link",
+      "targets": [
+        ["css=.shoppable-hero-page__item > .wt-card__action-link", "css:finder"],
+        ["xpath=//main[@id='content']/div/div/div/div/section/div[2]/div/div/div/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://www.etsy.com/search?q=garden+gift&anchor_listing_id=1817038503&mosv=sese&moci=1356634454515&mosi=1356674146053&max=25&is_merch_library=true&ref=hp_shoppable_hero_secondary')]", "xpath:href"],
+        ["xpath=//div[2]/div/div/div/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a4d6eed2-09ae-43b4-89c0-f666a23c287b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.inline-overlay-trigger",
+      "targets": [
+        ["css=.inline-overlay-trigger", "css:finder"],
+        ["xpath=//header[@id='gnav-header-inner']/div[3]/nav/ul/li/button", "xpath:idRelative"],
+        ["xpath=//li/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Sign in')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "e0f16e10-cd22-4084-9f7f-caead8a56299",
+      "comment": "",
+      "command": "click",
+      "target": "id=join_neu_email_field",
+      "targets": [
+        ["id=join_neu_email_field", "id"],
+        ["name=email", "name"],
+        ["css=#join_neu_email_field", "css:finder"],
+        ["xpath=//input[@id='join_neu_email_field']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "aa15c878-b0f1-4717-9f74-15fb8168eff0",
+      "comment": "",
+      "command": "type",
+      "target": "id=join_neu_email_field",
+      "targets": [
+        ["id=join_neu_email_field", "id"],
+        ["name=email", "name"],
+        ["css=#join_neu_email_field", "css:finder"],
+        ["xpath=//input[@id='join_neu_email_field']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "dew.mc3@gmail.com"
+    }, {
+      "id": "60ddd651-defb-4a2a-b4c1-ccbffd985fc5",
+      "comment": "",
+      "command": "click",
+      "target": "id=join_neu_password_field",
+      "targets": [
+        ["id=join_neu_password_field", "id"],
+        ["name=password", "name"],
+        ["css=#join_neu_password_field", "css:finder"],
+        ["xpath=//input[@id='join_neu_password_field']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[3]/input", "xpath:idRelative"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "42f89d69-1e8e-4a4d-94b8-2859f0adf665",
+      "comment": "",
+      "command": "type",
+      "target": "id=join_neu_password_field",
+      "targets": [
+        ["id=join_neu_password_field", "id"],
+        ["name=password", "name"],
+        ["css=#join_neu_password_field", "css:finder"],
+        ["xpath=//input[@id='join_neu_password_field']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[3]/input", "xpath:idRelative"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "Nada123@@"
+    }, {
+      "id": "8d60af91-9295-4d27-a995-0c735f28fb5a",
+      "comment": "",
+      "command": "click",
+      "target": "name=submit_attempt",
+      "targets": [
+        ["name=submit_attempt", "name"],
+        ["css=.wt-validation > .wt-btn", "css:finder"],
+        ["xpath=//button[@name='submit_attempt']", "xpath:attributes"],
+        ["xpath=//form[@id='join-neu-form']/div/div/div[7]/div/button", "xpath:idRelative"],
+        ["xpath=//form/div/div/div[7]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1d9bc90b-7e50-4e47-8682-833c5960ad95",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ge-menu--you-menu > .wt-menu__trigger__label",
+      "targets": [
+        ["css=.ge-menu--you-menu > .wt-menu__trigger__label", "css:finder"],
+        ["xpath=//header[@id='gnav-header-inner']/div[4]/nav/ul/li[5]/div/button/span", "xpath:idRelative"],
+        ["xpath=//li[5]/div/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c5ea7ff7-7e21-4dfc-8bb6-ac67cd166313",
+      "comment": "",
+      "command": "click",
+      "target": "css=.wt-m-xs-0:nth-child(2)",
+      "targets": [
+        ["css=.wt-m-xs-0:nth-child(2)", "css:finder"],
+        ["xpath=//header[@id='gnav-header-inner']/div[4]/nav/ul/li[5]/div/div/ul/li/a/span/p", "xpath:idRelative"],
+        ["xpath=//span/p", "xpath:position"],
+        ["xpath=//p[contains(.,'View your profile')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c0ee7dad-10c9-4a77-8dc8-88cbf511244b",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Edit public profile",
+      "targets": [
+        ["linkText=Edit public profile", "linkText"],
+        ["css=.wt-display-flex-xs:nth-child(2) > .wt-mr-xs-2", "css:finder"],
+        ["xpath=//a[contains(text(),'Edit public profile')]", "xpath:link"],
+        ["xpath=//div[@id='focused_search_large_header']/div/div/div[2]/div/div/div/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/your/profile?ref=profile_header')]", "xpath:href"],
+        ["xpath=//div/div/div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Edit public profile')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ee36d884-6d3a-4d5a-969f-006821a56155",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ae4038c3-ac3b-4ada-a844-f9f3389937eb",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Change or remove",
+      "targets": [
+        ["linkText=Change or remove", "linkText"],
+        ["css=.request-name-change", "css:finder"],
+        ["xpath=//a[contains(text(),'Change or remove')]", "xpath:link"],
+        ["xpath=//p[@id='full-name']/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '#namechange-overlay')]", "xpath:href"],
+        ["xpath=//p/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Change or remove')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "bea9c7b9-326c-4ea5-80b0-4b988555af68",
+      "comment": "",
+      "command": "click",
+      "target": "id=new-first-name",
+      "targets": [
+        ["id=new-first-name", "id"],
+        ["name=new-first-name", "name"],
+        ["css=#new-first-name", "css:finder"],
+        ["xpath=//input[@id='new-first-name']", "xpath:attributes"],
+        ["xpath=//div[@id='namechange-overlay']/div/form/div[2]/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0eacbbee-9ded-4c38-a112-afd3a47bec3f",
+      "comment": "",
+      "command": "type",
+      "target": "id=new-first-name",
+      "targets": [
+        ["id=new-first-name", "id"],
+        ["name=new-first-name", "name"],
+        ["css=#new-first-name", "css:finder"],
+        ["xpath=//input[@id='new-first-name']", "xpath:attributes"],
+        ["xpath=//div[@id='namechange-overlay']/div/form/div[2]/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/input", "xpath:position"]
+      ],
+      "value": "nada"
+    }, {
+      "id": "9a25b077-c5bd-463a-bb07-07df9d945348",
+      "comment": "",
+      "command": "click",
+      "target": "id=new-last-name",
+      "targets": [
+        ["id=new-last-name", "id"],
+        ["name=new-last-name", "name"],
+        ["css=#new-last-name", "css:finder"],
+        ["xpath=//input[@id='new-last-name']", "xpath:attributes"],
+        ["xpath=//div[@id='namechange-overlay']/div/form/div[2]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9c53814b-ce32-44e8-9a0e-bee8fbeaabbc",
+      "comment": "",
+      "command": "type",
+      "target": "id=new-last-name",
+      "targets": [
+        ["id=new-last-name", "id"],
+        ["name=new-last-name", "name"],
+        ["css=#new-last-name", "css:finder"],
+        ["xpath=//input[@id='new-last-name']", "xpath:attributes"],
+        ["xpath=//div[@id='namechange-overlay']/div/form/div[2]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/input", "xpath:position"]
+      ],
+      "value": "ahh1"
+    }, {
+      "id": "84497646-1718-43dc-bfa3-e482223e0e75",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "css=.namechange-overlay-form",
+      "targets": [
+        ["css=.namechange-overlay-form", "css:finder"],
+        ["xpath=(//form[@action='/your/profile'])[2]", "xpath:attributes"],
+        ["xpath=//div[@id='namechange-overlay']/div/form", "xpath:idRelative"],
+        ["xpath=//div[3]/div/form", "xpath:position"]
+      ],
+      "value": "265,190.1999969482422"
+    }, {
+      "id": "f4011410-9e9b-4061-9fb8-2b727bc907db",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "id=new-last-name-error",
+      "targets": [],
+      "value": "10000"
+    }, {
+      "id": "e62fd198-12ca-4db3-a78d-0e20f6fc0599",
+      "comment": "",
+      "command": "assertText",
+      "target": "id=new-last-name-error",
+      "targets": [],
+      "value": "Your last name contains invalid characters."
+    }, {
+      "id": "78ee1610-faf7-4587-826a-4592de2d26e0",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "2597cb23-f779-49a1-a051-a50db63c0057",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["b579a00f-a719-4e9b-902d-cd0da2351924", "75d65d95-a2b4-4b18-9166-57cd1f6596f9", "b4c1d3ec-aba2-4b8e-af37-f63b4876beb6"]
+  }],
+  "urls": ["https://www.etsy.com/"],
+  "plugins": []
+}
